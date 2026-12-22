@@ -1,0 +1,14 @@
+{
+  "name": "deckdoo",
+  "description": "O DeckDoo no Claude. Em teste.",
+  "owner": {
+    "name": "DeckDoo"
+  },
+  "plugins": [
+    {
+      "name": "deckdoo",
+      "description": "Confere se o computador está pronto para o DeckDoo. Versão de teste.",
+      "source": "./plugin"
+    }
+  ]
+}
