@@ -1,0 +1,8 @@
+{
+  "name": "deckdoo",
+  "version": "0.0.1",
+  "description": "Prepara o computador para separar os melhores trechos de vídeo e mandar para o DeckDoo. Versão de teste.",
+  "author": {
+    "name": "DeckDoo"
+  }
+}

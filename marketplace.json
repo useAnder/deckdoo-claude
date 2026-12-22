@@ -1,0 +1,18 @@
+{
+  "name": "deckdoo",
+  "description": "O DeckDoo no Claude. Em teste.",
+  "owner": {
+    "name": "DeckDoo"
+  },
+  "plugins": [
+    {
+      "name": "deckdoo",
+      "description": "Confere se o computador está pronto para o DeckDoo. Versão de teste.",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/useAnder/deckdoo-claude/releases/download/v0.0.1/deckdoo.zip",
+        "sha256": "9223231b36c69daa8164d54961822c4cba1e2110db8c86474864dc0974cf8d7b"
+      }
+    }
+  ]
+}
