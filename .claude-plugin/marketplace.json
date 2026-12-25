@@ -1,13 +1,13 @@
 {
   "name": "deckdoo",
-  "description": "O DeckDoo no Claude. Em teste.",
+  "description": "O DeckDoo no Claude.",
   "owner": {
     "name": "DeckDoo"
   },
   "plugins": [
     {
       "name": "deckdoo",
-      "description": "Confere se o computador está pronto para o DeckDoo. Versão de teste.",
+      "description": "Separa os melhores clipes dos seus vídeos, no seu computador, e manda só eles para o seu Banco de cenas no DeckDoo.",
       "source": "./plugin"
     }
   ]

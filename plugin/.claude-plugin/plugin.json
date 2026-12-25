@@ -1,8 +1,10 @@
 {
   "name": "deckdoo",
-  "version": "0.0.1",
-  "description": "Prepara o computador para separar os melhores trechos de vídeo e mandar para o DeckDoo. Versão de teste.",
-  "author": {
-    "name": "DeckDoo"
-  }
+  "displayName": "DeckDoo",
+  "version": "0.3.0",
+  "description": "Separa os melhores clipes dos seus vídeos, no seu computador, e manda só eles para o seu Banco de cenas no DeckDoo.",
+  "author": { "name": "DeckDoo", "url": "https://studio.deckdoo.com" },
+  "homepage": "https://github.com/useAnder/deckdoo-claude",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["video", "deckdoo", "ffmpeg"]
 }

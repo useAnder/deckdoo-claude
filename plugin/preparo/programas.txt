@@ -1,0 +1,10 @@
+# O que o preparo baixa: sistema, grupo, MB, endereco, SHA-256 do arquivo, e o que tirar de dentro dele.
+# Trocar de versao: baixar da origem, conferir a assinatura, trocar o hash e rodar os testes no Windows e no Mac.
+windows node 34 https://nodejs.org/dist/v22.24.0/node-v22.24.0-win-x64.zip 4263b6f719b291ceec663d4416100e745429f3981e76eb97d362409e635e3366 node-v22.24.0-win-x64/node.exe
+windows ffmpeg 114 https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd ffmpeg-9.1-essentials_build/bin/ffmpeg.exe ffmpeg-9.1-essentials_build/bin/ffprobe.exe
+mac node 47 https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz 3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b node-v22.24.0-darwin-arm64/bin/node
+mac ffmpeg 27 https://ffmpeg.martin-riedl.de/download/macos/arm64/1795207104_9.1/ffmpeg.zip 1f66e9a690a7f1c9e60b012379f8869c11818d1797f45b21dbb2f2564ba61ae1 ffmpeg
+mac ffmpeg 27 https://ffmpeg.martin-riedl.de/download/macos/arm64/1795207104_9.1/ffprobe.zip 6ef2df5f575042923a28537ab37adf936f28bf3e7b85de23a1447ed447ec1dbd ffprobe
+# A pagina que o proprio sistema usa para saber se ha internet, e a palavra que ela traz.
+windows internet 0 http://www.msftconnecttest.com/connecttest.txt - Microsoft
+mac internet 0 http://captive.apple.com/hotspot-detect.html - Success

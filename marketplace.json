@@ -1,17 +1,17 @@
 {
   "name": "deckdoo",
-  "description": "O DeckDoo no Claude. Em teste.",
+  "description": "O DeckDoo no Claude.",
   "owner": {
     "name": "DeckDoo"
   },
   "plugins": [
     {
       "name": "deckdoo",
-      "description": "Confere se o computador está pronto para o DeckDoo. Versão de teste.",
+      "description": "Separa os melhores clipes dos seus vídeos, no seu computador, e manda só eles para o seu Banco de cenas no DeckDoo.",
       "source": {
         "source": "archive",
-        "url": "https://github.com/useAnder/deckdoo-claude/releases/download/v0.0.1/deckdoo.zip",
-        "sha256": "9223231b36c69daa8164d54961822c4cba1e2110db8c86474864dc0974cf8d7b"
+        "url": "https://github.com/useAnder/deckdoo-claude/releases/download/v0.3.0/deckdoo.zip",
+        "sha256": "e7ef51edc7d3d06e6e37fde92690e25ec71644da109a5959276e84b93c69a19d"
       }
     }
   ]
